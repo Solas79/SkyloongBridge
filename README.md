@@ -1,9 +1,13 @@
 ## Skyloong Bridge LG HUB
+
+Release V0.3 kompatibel mit LG-Hub 2026.8.1032158
+Versionssperre entfernt
+
 Das Programm stellt eine Verbindung zwischen den Tastaturen der GK6+ (Skyloong, Epomaker) und LG Hub zur verfügung/
 Dadurch lassen sich die Skyloong Tastaturen in die LG Hub einbinden. Es sollten dadurch auch alle Funktionen gegeben sein/
 
 1. Skyloong Bridge.app zum Beispiel nach Programme kopieren.
-2. ### Logitech G Hub 2026.7.1011216 muss installiert sein. (nur mit dieser Software getestet)
+~~2. ### Logitech G Hub 2026.7.1011216 muss installiert sein. (nur mit dieser Software getestet)~~
 3. Tastatur per USB verbinden und die App öffnen.
 4. Eingabeüberwachung für Skyloong Bridge freigeben.
 5. Einrichten / prüfen, dann Starten wählen.
@@ -24,10 +28,13 @@ Skyloong Bridge wurde komplett mit KI erstellt
 
 ## Skyloong Bridge LG HUB
 
+Release V0.3 compatible with LG-Hub 2026.8.1032158
+Versionslock removed
+
 This program establishes a connection between GK6+ series keyboards (Skyloong, Epomaker) and LG HUB, allowing Skyloong keyboards to be integrated into the LG HUB ecosystem. All standard functions should be supported.
 
 Copy the "Skyloong Bridge.app" file to your Applications folder (or a similar directory).
-##Logitech G HUB version 2026.7.1011216 must be installed (this is the only version tested).
+~~##Logitech G HUB version 2026.7.1011216 must be installed (this is the only version tested).~~
 
 Connect your keyboard via USB and launch the app.
 Grant "Input Monitoring" permissions to Skyloong Bridge.
