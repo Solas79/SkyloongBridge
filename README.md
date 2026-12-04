@@ -1,5 +1,7 @@
 ## Skyloong Bridge LG HUB
 
+Release V0.4.1 inaktivitäts Profil (Bildschirm dunkel und/oder Bildschirmschoner)
+
 Release V0.3 kompatibel mit LG-Hub 2026.8.1032158
 Versionssperre entfernt
 
@@ -27,6 +29,8 @@ Skyloong Bridge wurde komplett mit KI erstellt
 
 
 ## Skyloong Bridge LG HUB
+
+Release V0.4.1 Inactivity Profile (screen dimmed and/or screensaver)
 
 Release V0.3 compatible with LG-Hub 2026.8.1032158
 Versionslock removed
